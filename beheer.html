@@ -6,7 +6,7 @@
 <title>KA-Meldpunt 2026 — Beheer</title>
 <script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.28.0/lib/msal-browser.min.js"></script>
 <style>
-:root{--blauw:#1F4E79;--blauw-l:#2E75B6;--blauw-bg:#eaf0fb;--blauw-br:#b8cff0;--tekst:#1a1d27;--muted:#5a6070;--bg:#f4f5f7;--wit:#fff;--border:#dde2ec;--grn:#2a9e68;--grn-bg:#e8f8f1;--grn-br:#a0ddc0;--red:#c83232;--red-bg:#fdeaea;--red-br:#f0aaaa;--amb:#b07800;--amb-bg:#fdf5e0;--amb-br:#f0d890;--pink:#c94070;--pink-bg:#fceef4;--pink-br:#f0b0cc;--r:8px;--rl:12px}
+:root{--blauw:#1B6E3A;--blauw-l:#2F8F55;--blauw-bg:#E8F4EE;--blauw-br:#C8E6D0;--tekst:#1a1d27;--muted:#5a6070;--bg:#f4f5f7;--wit:#fff;--border:#dde2ec;--grn:#2a9e68;--grn-bg:#e8f8f1;--grn-br:#a0ddc0;--red:#c83232;--red-bg:#fdeaea;--red-br:#f0aaaa;--amb:#b07800;--amb-bg:#fdf5e0;--amb-br:#f0d890;--pink:#c94070;--pink-bg:#fceef4;--pink-br:#f0b0cc;--r:8px;--rl:12px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;background:var(--bg);color:var(--tekst);-webkit-font-smoothing:antialiased}
 .shell{display:flex;height:100vh;overflow:hidden}
@@ -43,7 +43,7 @@ html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;bac
 .b-muted{background:var(--bg);color:var(--muted);border-color:var(--border)}
 .btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;font-family:inherit;padding:6px 13px;border-radius:var(--r);cursor:pointer;border:1px solid var(--border);background:var(--wit);color:var(--tekst);transition:all .12s}
 .btn:hover{background:var(--bg);border-color:#bbc}
-.btn-p{background:var(--blauw);border-color:var(--blauw);color:#fff}.btn-p:hover{background:#154060}
+.btn-p{background:var(--blauw);border-color:var(--blauw);color:#fff}.btn-p:hover{background:#0F4A27}
 .btn-r{background:var(--red);border-color:var(--red);color:#fff}
 .btn-sm{font-size:11px;padding:4px 9px}
 .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
@@ -81,7 +81,7 @@ tr:last-child td{border-bottom:none}tr:hover td{background:var(--blauw-bg)}
 .frow{display:flex;gap:9px;margin-bottom:9px}.frow:last-child{margin-bottom:0}
 .brow{display:flex;gap:7px;justify-content:flex-end;margin-top:14px}
 .alert{display:flex;align-items:flex-start;gap:9px;padding:9px 13px;border-radius:var(--r);margin-bottom:12px;font-size:12px;line-height:1.6;border:1px solid}
-.al-b{background:var(--blauw-bg);border-color:var(--blauw-br);color:#1a3a6e}
+.al-b{background:var(--blauw-bg);border-color:var(--blauw-br);color:#0F4A27}
 .al-pk{background:var(--pink-bg);border-color:var(--pink-br);color:#72243E}
 .al-r{background:var(--red-bg);border-color:var(--red-br);color:#791F1F}
 .al-a{background:var(--amb-bg);border-color:var(--amb-br);color:#7a5500}
@@ -956,7 +956,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeHelp();
 
 <div class="help-overlay" id="helpOverlay" onclick="closeHelp()"></div>
 <div class="help-drawer" id="helpDrawer">
-  <div class="help-hdr" style="background:#1A6B4A">
+  <div class="help-hdr" style="background:#1B6E3A">
     <h2>&#9432; Help &mdash; Meldpunt Beheer</h2>
     <button class="help-close" onclick="closeHelp()">&#x2715;</button>
   </div>
@@ -968,7 +968,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeHelp();
   </div>
   <div class="help-body">
     <div class="help-section active" id="help-algemeen">
-      <h3 style="color:#1A6B4A">&#8505; Over Meldpunt Beheer</h3>
+      <h3 style="color:#1B6E3A">&#8505; Over Meldpunt Beheer</h3>
       <p>De <strong>beheerdersmodule</strong> geeft directie en zorgcoördinatoren een volledig overzicht van alle meldingen, met filters per school, type en periode.</p>
       <div class="help-tip"><strong>Toegang:</strong> enkel voor directie, zorgcoördinatoren en systeembeheer. Aanmelden via Microsoft 365.</div>
       <h4>Wie heeft toegang?</h4>
@@ -979,7 +979,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeHelp();
       </ul>
     </div>
     <div class="help-section" id="help-dashboard">
-      <h3 style="color:#1A6B4A">&#128202; Dashboard</h3>
+      <h3 style="color:#1B6E3A">&#128202; Dashboard</h3>
       <p>Het dashboard toont een overzicht van recente meldingen per type en school.</p>
       <h4>Schoolfilter</h4>
       <p>Gebruik de dropdown bovenaan om te filteren op een specifieke school of alle scholen tegelijk te bekijken.</p>
@@ -989,15 +989,15 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')closeHelp();
       <p>De lijst toont de meest recente meldingen. Klik op een melding om de volledige details te bekijken en een opvolgingsstatus in te stellen.</p>
     </div>
     <div class="help-section" id="help-meldingen">
-      <h3 style="color:#1A6B4A">&#128196; Meldingen beheren</h3>
-      <div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">1</div><div class="help-step-txt">Klik op een melding in de lijst om de details te openen</div></div>
-      <div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">2</div><div class="help-step-txt">Bekijk de omschrijving, betrokkenen en ingediende datum</div></div>
-      <div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">3</div><div class="help-step-txt">Stel de status in: nieuw → in behandeling → afgehandeld</div></div>
-      <div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">4</div><div class="help-step-txt">Voeg een opvolgingsnotitie toe indien nodig</div></div>
+      <h3 style="color:#1B6E3A">&#128196; Meldingen beheren</h3>
+      <div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">1</div><div class="help-step-txt">Klik op een melding in de lijst om de details te openen</div></div>
+      <div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">2</div><div class="help-step-txt">Bekijk de omschrijving, betrokkenen en ingediende datum</div></div>
+      <div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">3</div><div class="help-step-txt">Stel de status in: nieuw → in behandeling → afgehandeld</div></div>
+      <div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">4</div><div class="help-step-txt">Voeg een opvolgingsnotitie toe indien nodig</div></div>
       <div class="help-tip"><strong>Privacy:</strong> behandel meldingen vertrouwelijk. Deel details nooit buiten het bevoegd team.</div>
     </div>
     <div class="help-section" id="help-export">
-      <h3 style="color:#1A6B4A">&#128229; Exporteren</h3>
+      <h3 style="color:#1B6E3A">&#128229; Exporteren</h3>
       <p>Meldingen kunnen geëxporteerd worden voor externe rapportage (CLB, pedagogische begeleiding, jaarverslag).</p>
       <h4>Export opties</h4>
       <ul>

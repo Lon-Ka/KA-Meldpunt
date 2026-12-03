@@ -6,7 +6,7 @@
 <title>KA-Meldpunt 2026</title>
 <script src="https://cdn.jsdelivr.net/npm/@azure/msal-browser@3.28.0/lib/msal-browser.min.js"></script>
 <style>
-:root{--blauw:#1F4E79;--blauw-l:#2E75B6;--blauw-bg:#eaf0fb;--blauw-br:#b8cff0;--tekst:#1a1d27;--muted:#5a6070;--bg:#f4f5f7;--wit:#fff;--border:#dde2ec;--grn:#2a9e68;--grn-bg:#e8f8f1;--grn-br:#a0ddc0;--red:#c83232;--red-bg:#fdeaea;--red-br:#f0aaaa;--amb:#b07800;--amb-bg:#fdf5e0;--amb-br:#f0d890;--pink:#c94070;--pink-bg:#fceef4;--pink-br:#f0b0cc;--ora:#d4621e;--ora-bg:#fdf0e8;--ora-br:#f0c8a0;--r:8px;--rl:12px}
+:root{--blauw:#1B6E3A;--blauw-l:#2F8F55;--blauw-bg:#E8F4EE;--blauw-br:#C8E6D0;--tekst:#1a1d27;--muted:#5a6070;--bg:#f4f5f7;--wit:#fff;--border:#dde2ec;--grn:#2a9e68;--grn-bg:#e8f8f1;--grn-br:#a0ddc0;--red:#c83232;--red-bg:#fdeaea;--red-br:#f0aaaa;--amb:#b07800;--amb-bg:#fdf5e0;--amb-br:#f0d890;--pink:#c94070;--pink-bg:#fceef4;--pink-br:#f0b0cc;--ora:#d4621e;--ora-bg:#fdf0e8;--ora-br:#f0c8a0;--r:8px;--rl:12px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;background:var(--bg);color:var(--tekst);-webkit-font-smoothing:antialiased}
 .shell{display:flex;height:100vh;overflow:hidden}
@@ -48,7 +48,7 @@ html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;bac
 .btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;font-family:inherit;padding:6px 13px;border-radius:var(--r);cursor:pointer;border:1px solid var(--border);background:var(--wit);color:var(--tekst);transition:all .12s}
 .btn:hover{background:var(--bg)}.btn:active{transform:scale(.98)}
 .btn svg{width:13px;height:13px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.btn-p{background:var(--blauw);border-color:var(--blauw);color:#fff}.btn-p:hover{background:#154060}
+.btn-p{background:var(--blauw);border-color:var(--blauw);color:#fff}.btn-p:hover{background:#0F4A27}
 .btn-pk{background:var(--pink);border-color:var(--pink);color:#fff}
 .btn-or{background:var(--ora);border-color:var(--ora);color:#fff}
 .btn-r{background:var(--red);border-color:var(--red);color:#fff}
@@ -59,7 +59,7 @@ html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;bac
 .screen{display:none}.screen.active{display:block;animation:fi .18s ease}
 @keyframes fi{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 .alert{display:flex;align-items:flex-start;gap:9px;padding:9px 13px;border-radius:var(--r);margin-bottom:12px;font-size:12px;line-height:1.6;border:1px solid}
-.al-b{background:var(--blauw-bg);border-color:var(--blauw-br);color:#1a3a6e}
+.al-b{background:var(--blauw-bg);border-color:var(--blauw-br);color:#0F4A27}
 .al-a{background:var(--amb-bg);border-color:var(--amb-br);color:#7a5500}
 .al-pk{background:var(--pink-bg);border-color:var(--pink-br);color:#72243E}
 .al-r{background:var(--red-bg);border-color:var(--red-br);color:#791F1F}
@@ -80,7 +80,7 @@ html,body{height:100%;font-family:'Segoe UI',Arial,sans-serif;font-size:13px;bac
 .ff{flex:1;min-width:0}
 .ff label{display:block;font-size:11px;color:var(--muted);margin-bottom:3px;font-weight:500}
 .ff input,.ff select,.ff textarea{width:100%;font-size:12px;font-family:inherit;background:var(--wit);color:var(--tekst);border:1px solid var(--border);border-radius:var(--r);padding:6px 9px;outline:none;transition:border-color .12s;appearance:none}
-.ff input:focus,.ff select:focus,.ff textarea:focus{border-color:var(--blauw-l);box-shadow:0 0 0 3px rgba(46,117,182,.1)}
+.ff input:focus,.ff select:focus,.ff textarea:focus{border-color:var(--blauw-l);box-shadow:0 0 0 3px rgba(47,143,85,.1)}
 .ff textarea{resize:vertical;min-height:60px;line-height:1.5}
 .fnote{font-size:10px;color:var(--muted);margin-top:3px;display:flex;align-items:center;gap:3px}
 .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
@@ -936,11 +936,11 @@ document.addEventListener('DOMContentLoaded', function() {
 <!-- HELP DRAWER -->
 <div class="help-overlay" id="helpOverlay" onclick="closeHelp()"></div>
 <div class="help-drawer" id="helpDrawer">
-  <div class="help-hdr" style="background:#1A6B4A">
+  <div class="help-hdr" style="background:#1B6E3A">
     <h2>&#9432; Help &mdash; Meldpunt</h2>
     <button class="help-close" onclick="closeHelp()">&#x2715;</button>
   </div>
-  <div class="help-nav"><button class="help-tab  active" onclick="showHelpTab('algemeen',this)">Algemeen</button><button class="help-tab" onclick="showHelpTab('aangifte',this)">Melding indienen</button><button class="help-tab" onclick="showHelpTab('beheer',this)">Beheer</button></div><div class="help-body"><div class="help-section  active" id="help-algemeen"><h3 style="color:#1A6B4A">&#8505; Over het Meldpunt</h3><p>Meld veiligheids- en welzijnsincidenten. Enkel via het portaal.</p><h4>Modules</h4><ul><li><strong>Veiligheid:</strong> arbeids- en leerlingongevallen, EHBO, risico</li><li><strong>Welzijn:</strong> pesten, psychosociaal, grensoverschrijdend</li><li><strong>Incidenten:</strong> agressie, diefstal, vandalisme</li></ul><div class="help-tip"><strong>Vertrouwelijk:</strong> enkel zichtbaar voor directie en zorgcoördinator.</div></div><div class="help-section" id="help-aangifte"><h3 style="color:#1A6B4A">&#9889; Melding indienen</h3><div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">1</div><div class="help-step-txt">Kies het type incident</div></div><div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">2</div><div class="help-step-txt">Vul datum en omschrijving in</div></div><div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">3</div><div class="help-step-txt">Voeg betrokkenen toe (optioneel)</div></div><div class="help-step"><div class="help-step-nr" style="background:#1A6B4A">4</div><div class="help-step-txt">Dien in — directie wordt verwittigd</div></div></div><div class="help-section" id="help-beheer"><h3 style="color:#1A6B4A">&#9881; Voor directie</h3><p>Via <strong>Beheerpaneel</strong> zie je alle meldingen per school, gefilterd op type en periode. Klik op een melding om status te wijzigen en opvolgingsnotitie toe te voegen.</p></div></div>
+  <div class="help-nav"><button class="help-tab  active" onclick="showHelpTab('algemeen',this)">Algemeen</button><button class="help-tab" onclick="showHelpTab('aangifte',this)">Melding indienen</button><button class="help-tab" onclick="showHelpTab('beheer',this)">Beheer</button></div><div class="help-body"><div class="help-section  active" id="help-algemeen"><h3 style="color:#1B6E3A">&#8505; Over het Meldpunt</h3><p>Meld veiligheids- en welzijnsincidenten. Enkel via het portaal.</p><h4>Modules</h4><ul><li><strong>Veiligheid:</strong> arbeids- en leerlingongevallen, EHBO, risico</li><li><strong>Welzijn:</strong> pesten, psychosociaal, grensoverschrijdend</li><li><strong>Incidenten:</strong> agressie, diefstal, vandalisme</li></ul><div class="help-tip"><strong>Vertrouwelijk:</strong> enkel zichtbaar voor directie en zorgcoördinator.</div></div><div class="help-section" id="help-aangifte"><h3 style="color:#1B6E3A">&#9889; Melding indienen</h3><div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">1</div><div class="help-step-txt">Kies het type incident</div></div><div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">2</div><div class="help-step-txt">Vul datum en omschrijving in</div></div><div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">3</div><div class="help-step-txt">Voeg betrokkenen toe (optioneel)</div></div><div class="help-step"><div class="help-step-nr" style="background:#1B6E3A">4</div><div class="help-step-txt">Dien in — directie wordt verwittigd</div></div></div><div class="help-section" id="help-beheer"><h3 style="color:#1B6E3A">&#9881; Voor directie</h3><p>Via <strong>Beheerpaneel</strong> zie je alle meldingen per school, gefilterd op type en periode. Klik op een melding om status te wijzigen en opvolgingsnotitie toe te voegen.</p></div></div>
   <div class="help-footer">Scholengroep Kapelle-op-den-Bos BaO — ict@gebaska.be</div>
 </div>
 </body>
